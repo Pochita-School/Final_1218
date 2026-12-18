@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #f4f5f7;
+    color: #18181b;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .font-numeric {
+    font-family: 'JetBrains Mono', 'Plus Jakarta Sans', 'Noto Sans KR', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
