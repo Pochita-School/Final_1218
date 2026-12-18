@@ -1,3 +1,7 @@
+/**
+ * 무료배송 결제 금액 계산기 (B형)
+ * 제작자: 최민수
+ */
 import React, { useState } from 'react';
 import {
   AlertCircle,
